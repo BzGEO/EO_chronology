@@ -45,7 +45,7 @@ Earth observation satellite launches, failures, and data collection events
 | **18 Nov.** | 2017 | Launch: **NOAA-20** (*formerly JPSS-1*) satellite (NASA, NOAA) | x | | x | |  | ** | [link]() |
 | **5 Dec.** | 2018 | Launch: **GEDI** instrument (NASA) | | | | | x | ** | [link]() |
 | **5 Dec.** | 2024 | Launch: **Sentinel-1C** satellite (Copernicus) | | | | x |  | ** | [link]() |
-| **18 Dec.** | 1999 | Launch: **Terra** satellite (NASA)  | x | | x | |  | ** | [link]() |
+| **18 Dec.** | 1999 | Launch: **Terra** satellite (NASA)  | x | | x | |  | *It was decommissioned on 1 Dec. 2026* | [link](https://terra.nasa.gov/news/terra-passivation-on-december-1-2026) |
 | **** |  |   | | | | | | ** |  |
 
 ## Table 2.
