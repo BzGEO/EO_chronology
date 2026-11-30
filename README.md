@@ -41,8 +41,8 @@ Earth observation satellite launches, failures, and data collection events
 | **28 Oct.** | 2011 | Launch: **Suomi NPP** satellite (NASA, NOAA, DoD) | x | | x | |  | *It was decommissioned on 2 Nov. 2026* | [link](https://www.earthdata.nasa.gov/data/alerts-outages/suomi-npp-observations-cease-november-2-2026) |
 | **4 Nov.** | 2025 | Launch: **Sentinel-1D** satellite (Copernicus) | | | | x |  | ** | [video](https://www.esa.int/ESA_Multimedia/Videos/2025/11/Copernicus_Sentinel-1D_launch_highlights) |
 | **10 Nov.** | 2022 | Launch: **NOAA-21** (*formerly JPSS-2*) satellite (NASA, NOAA) | x | | x | |  | ** | [link]() |
-| **20 Nov.** | 2000 | Launch failure: **QuickBird-1** satellite (DigitalGlobe) | x | | | |  | ** | [link]() |
 | **18 Nov.** | 2017 | Launch: **NOAA-20** (*formerly JPSS-1*) satellite (NASA, NOAA) | x | | x | |  | ** | [link]() |
+| **20 Nov.** | 2000 | Launch failure: **QuickBird-1** satellite (DigitalGlobe) | x | | | |  | ** | [link]() |
 | **5 Dec.** | 2018 | Launch: **GEDI** instrument (NASA) | | | | | x | ** | [link]() |
 | **5 Dec.** | 2024 | Launch: **Sentinel-1C** satellite (Copernicus) | | | | x |  | ** | [link]() |
 | **18 Dec.** | 1999 | Launch: **Terra** satellite (NASA)  | x | | x | |  | *It was decommissioned on 1 Dec. 2026* | [link](https://terra.nasa.gov/news/terra-passivation-on-december-1-2026) |
