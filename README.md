@@ -38,7 +38,7 @@ Earth observation satellite launches, failures, and data collection events
 | **27 Sept.** | 2021 | Launch: **Landsat-9** satellite (NASA, USGS) | x | | x | |  | ** | [video](https://youtu.be/OhUOmNTUO9I) |
 | **5 Oct.** | 1993 | Launch failure: **Landsat-6** satellite (NASA, USGS) | x | | x | |  | ** | [link]() |
 | **18 Oct.** | 2001 | Launch: **QuickBird-2** satellite (DigitalGlobe) | x | | | |  | ** | [link]() |
-| **28 Oct.** | 2011 | Launch: **Suomi NPP** satellite (NASA, NOAA, DoD) | x | | x | |  | ** | [link]() |
+| **28 Oct.** | 2011 | Launch: **Suomi NPP** satellite (NASA, NOAA, DoD) | x | | x | |  | *It was decommissioned on 2 Nov. 2026* | [link](https://www.earthdata.nasa.gov/data/alerts-outages/suomi-npp-observations-cease-november-2-2026) |
 | **4 Nov.** | 2025 | Launch: **Sentinel-1D** satellite (Copernicus) | | | | x |  | ** | [video](https://www.esa.int/ESA_Multimedia/Videos/2025/11/Copernicus_Sentinel-1D_launch_highlights) |
 | **10 Nov.** | 2022 | Launch: **NOAA-21** (*formerly JPSS-2*) satellite (NASA, NOAA) | x | | x | |  | ** | [link]() |
 | **20 Nov.** | 2000 | Launch failure: **QuickBird-1** satellite (DigitalGlobe) | x | | | |  | ** | [link]() |
